@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#07130f">
   <meta name="description" content="Meet AIKYA — a student team bringing ideas to life through creativity, collaboration and Unity game development.">
   <title>AIKYA — One Team. One Vision.</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -16,7 +16,7 @@
   <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
   <header class="site-header">
     <a class="brand" href="#home" aria-label="AIKYA home">
-      <img src="assets/aikya-mark.svg" alt="" class="brand-mark">
+      <img src="aikya-mark.svg" alt="" class="brand-mark">
       <span>AIKYA<span class="brand-dot">.</span></span>
     </a>
     <nav aria-label="Main navigation">
@@ -37,7 +37,7 @@
       </div>
       <div class="hero-art" aria-label="Abstract green unity-inspired geometric artwork">
         <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-        <div class="core"><img src="assets/aikya-mark.svg" alt="AIKYA symbol"></div>
+        <div class="core"><img src="aikya-mark.svg" alt="AIKYA symbol"></div>
         <span class="float-tag tag-top">CREATE</span><span class="float-tag tag-right">COLLABORATE</span><span class="float-tag tag-bottom">BUILD</span>
         <div class="art-caption"><span>01 / OUR MINDSET</span><span>UNITY IN EVERY IDEA</span></div>
       </div>
@@ -86,12 +86,12 @@
       <div class="contact-glow"></div>
       <div class="section-kicker">04 — LET'S CONNECT</div>
       <h2>Good things happen<br>when we <span>connect.</span></h2>
-      <p>Have a question, an idea, or want to know more about AIKYA? We'd be happy to hear from you.</p>
-      <a class="button button-primary" href="mailto:aikys901@gmail.com">aikys901@gmail.com <span>↗</span></a>
+      <p>Want to know more about AIKYA or explore a collaboration? Connect with one of our team members.</p>
+      
     </section>
   </main>
 
-  <footer><a class="brand footer-brand" href="#home"><img src="assets/aikya-mark.svg" alt=""><span>AIKYA<span class="brand-dot">.</span></span></a><span>UNITED BY IDEAS. BUILT TOGETHER.</span><span>© <span id="year"></span> AIKYA TEAM</span></footer>
+  <footer><a class="brand footer-brand" href="#home"><img src="aikya-mark.svg" alt=""><span>AIKYA<span class="brand-dot">.</span></span></a><span>UNITED BY IDEAS. BUILT TOGETHER.</span><span>© <span id="year"></span> AIKYA TEAM</span></footer>
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
